@@ -1,27 +1,29 @@
-# WasmPress Platform
+# PixGrow Image Optimizer
 
 > **Zero-Server-CPU WebAssembly-Powered Image Optimization for WordPress**
 
-Welcome to the official repository for **WasmPress**, a revolutionary WordPress image optimization suite that performs high-performance image compression client-side in the web browser using WebAssembly (Wasm). By offloading heavy optimization work to local machine resources, WasmPress enables shared hosts to optimize thousands of images safely without server crashes, PHP timeouts, or third-party subscription API fees.
+🔗 **[Live Demo & Docs](https://www.hisantosh.com/pixgrow-image-optimizer)** · 👨‍💻 **Built by [Santosh Gautam — Freelance Full Stack & WordPress Developer](https://www.hisantosh.com/freelance-developer)**
 
-This repository serves as the unified release-candidate foundation for WasmPress, housing both the **Free Plugin Core** and the **Pro Plugin Addon**, alongside comprehensive documentation and platform assets.
+Welcome to the official repository for **PixGrow Image Optimizer**, a WordPress image optimization suite that performs high-performance WebP and AVIF image compression client-side in the web browser using WebAssembly (Wasm). By offloading heavy optimization work to local machine resources, PixGrow Image Optimizer enables shared hosts to optimize thousands of images safely without server crashes, PHP timeouts, or third-party subscription API fees.
+
+This repository serves as the unified release-candidate foundation for **PixGrow Image Optimizer**, housing both the **Free Plugin Core** and the **Pro Plugin Addon**, alongside comprehensive documentation and platform assets.
 
 ---
 
 ## 📂 Repository Structure
 
-The WasmPress mono-repo is organized into the following clean, professional layout:
+The PixGrow Image Optimizer mono-repo is organized into the following clean, professional layout:
 
 ```text
-wasmpress-platform/
-├── wasmpress-image-optimizer/      # Free Plugin Core
-├── wasmpress-image-optimizer-pro/  # Pro Plugin Addon
-├── documentation/                  # Deep guides, setup manuals, and architecture sheets
-├── assets/                         # Branding elements, screenshots, and visual media
-├── README.md                       # Repository overview and platform guide
-├── CHANGELOG.md                    # Detailed release history and milestone tracker
-├── LICENSE                         # Repository licensing terms (GPLv2+)
-└── .gitignore                      # Professional file exclusion configuration
+pixgrow-image-optimizer/
+├── pixgrow-image-optimizer/      # Free Plugin Core
+├── pixgrow-image-optimizer-pro/  # Pro Plugin Addon
+├── documentation/                # Deep guides, setup manuals, and architecture sheets
+├── assets/                       # Branding elements, screenshots, and visual media
+├── README.md                     # Repository overview and platform guide
+├── CHANGELOG.md                  # Detailed release history and milestone tracker
+├── LICENSE                       # Repository licensing terms (GPLv2+)
+└── .gitignore                    # Professional file exclusion configuration
 ```
 
 ---
@@ -53,14 +55,14 @@ This repository baseline integrates several major engineering milestones across 
 ## 🛠️ Installation & Activation
 
 ### 1. Free Core Installation
-1. Download the `wasmpress-image-optimizer` folder.
+1. Download the `pixgrow-image-optimizer` folder.
 2. Upload it to your WordPress site's `/wp-content/plugins/` directory.
-3. Activate **WasmPress** via the **Plugins** menu.
+3. Activate **PixGrow Image Optimizer** via the **Plugins** menu.
 
 ### 2. Pro Addon Installation (Requires Free Core)
-1. Download the `wasmpress-image-optimizer-pro` folder.
+1. Download the `pixgrow-image-optimizer-pro` folder.
 2. Upload it to your WordPress site's `/wp-content/plugins/` directory.
-3. Activate **WasmPress Pro** via the **Plugins** menu.
+3. Activate **PixGrow Image Optimizer Pro** via the **Plugins** menu.
 4. Enter your license key in the **Account** tab or dashboard banner.
 
 ---
@@ -82,6 +84,6 @@ php scratch/validate_stability.php
 
 ## 📄 License & Terms
 
-WasmPress is released under the **GNU GPLv2 or later** license. See the `LICENSE` file for full terms and conditions.
+PixGrow Image Optimizer is released under the **GNU GPLv2 or later** license. See the `LICENSE` file for full terms and conditions.
 
-Designed and engineered with care to wow your users and speed up your WordPress platform. 🚀
+Engineered by **[Santosh Gautam](https://www.hisantosh.com/freelance-developer)** · Documentation & Demo: **[hisantosh.com/pixgrow-image-optimizer](https://www.hisantosh.com/pixgrow-image-optimizer)** 🚀
